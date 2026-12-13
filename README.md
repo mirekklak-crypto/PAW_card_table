@@ -1,3 +1,4 @@
-# Card Table
+# PAW_card_table – Card Table
 
-FE dla Deck of Cards API (PAW, ocena 3.0).
+Frontend (React + Vite + TypeScript) dla API [Deck of Cards](https://deckofcardsapi.com).  
+
