@@ -29,3 +29,12 @@ export type PileResponse = DeckResponse & {
     piles: Record<string, PileInfo>
     cards?: Card[]
 }
+
+// wpis lokalnej historii operacji na FE
+export type HistoryEntry = { 
+    id: string
+    at: string
+    action: string
+    detail?: string
+}
+
